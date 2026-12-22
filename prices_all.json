@@ -1325,6 +1325,10 @@
         [
           1797817916777,
           100055
+        ],
+        [
+          1797910939571,
+          100055
         ]
       ],
       "available": true,
@@ -3998,6 +4002,10 @@
         ],
         [
           1797817916777,
+          40997
+        ],
+        [
+          1797910939571,
           40997
         ]
       ],
@@ -6682,10 +6690,19 @@
         [
           1797817916777,
           43045
+        ],
+        [
+          1797910939571,
+          43045
         ]
       ],
       "available": true,
       "recent_sales": [
+        {
+          "date": "2026-12-18",
+          "price": 411.99,
+          "title": "Pillars of Strength - Booster Box Unopened English[TCGPlayer]"
+        },
         {
           "date": "2026-12-15",
           "price": 420.0,
@@ -6705,11 +6722,6 @@
           "date": "2026-11-27",
           "price": 449.45,
           "title": "Pillars of Strength - Booster Box Unopened English[TCGPlayer]"
-        },
-        {
-          "date": "2026-11-26",
-          "price": 426.0,
-          "title": "2023 One Piece Pillars of Strength Booster Box OP-03 English Sealed NO RESERVE[e"
         }
       ],
       "ebay_query": "One Piece Pillars of Strength Booster Box english sealed",
@@ -9365,10 +9377,19 @@
         [
           1797817916777,
           43941
+        ],
+        [
+          1797910939571,
+          43941
         ]
       ],
       "available": true,
       "recent_sales": [
+        {
+          "date": "2026-12-18",
+          "price": 426.49,
+          "title": "Kingdoms of Intrigue - Booster Box Unopened English[TCGPlayer]"
+        },
         {
           "date": "2026-12-16",
           "price": 425.0,
@@ -9386,11 +9407,6 @@
         },
         {
           "date": "2026-12-04",
-          "price": 450.0,
-          "title": "Kingdoms of Intrigue - Booster Box Unopened English[TCGPlayer]"
-        },
-        {
-          "date": "2026-12-03",
           "price": 450.0,
           "title": "Kingdoms of Intrigue - Booster Box Unopened English[TCGPlayer]"
         }
@@ -12039,10 +12055,24 @@
         [
           1797817916777,
           82000
+        ],
+        [
+          1797910939571,
+          82000
         ]
       ],
       "available": true,
       "recent_sales": [
+        {
+          "date": "2026-12-21",
+          "price": 830.0,
+          "title": "Bandai One Piece Card Game OP-05 Awakening of the New Era Booster Box English[eB"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 899.0,
+          "title": "Awakening of the New Era - Booster Box Unopened English[TCGPlayer]"
+        },
         {
           "date": "2026-12-19",
           "price": 810.0,
@@ -12054,19 +12084,9 @@
           "title": "ONE PIECE CARD GAME OP05 AWAKENING OF THE NEW ERA OP5 ENG NEW SEALED BOOSTER BOX"
         },
         {
-          "date": "2026-12-17",
-          "price": 820.0,
-          "title": "Bandai One Piece Card Game OP-05 Awakening New Era English Booster Box Sealed[eB"
-        },
-        {
-          "date": "2026-12-16",
-          "price": 820.0,
-          "title": "Bandai One Piece Card Game OP-05 Awakening New Era English Booster Box 24pk[eBay"
-        },
-        {
-          "date": "2026-12-15",
-          "price": 825.0,
-          "title": "sealed English One Piece OP-05 Awakening New Era Booster Box + Free Garp Funko[e"
+          "date": "2026-12-18",
+          "price": 899.0,
+          "title": "Awakening of the New Era - Booster Box Unopened English[TCGPlayer]"
         }
       ],
       "ebay_query": "One Piece Awakening New Era Booster Box english sealed",
@@ -14706,10 +14726,19 @@
         [
           1797817916777,
           23388
+        ],
+        [
+          1797910939571,
+          23388
         ]
       ],
       "available": true,
       "recent_sales": [
+        {
+          "date": "2026-12-21",
+          "price": 374.95,
+          "title": "Wings of the Captain - Booster Box Unopened English[TCGPlayer]"
+        },
         {
           "date": "2026-12-20",
           "price": 255.0,
@@ -14718,11 +14747,6 @@
         {
           "date": "2026-12-20",
           "price": 239.07,
-          "title": "2023 ONE PIECE OP-06 WINGS OF THE CAPTAIN SEALED BOOSTER BOX[eBay]"
-        },
-        {
-          "date": "2026-12-20",
-          "price": 228.67,
           "title": "2023 ONE PIECE OP-06 WINGS OF THE CAPTAIN SEALED BOOSTER BOX[eBay]"
         },
         {
@@ -17374,10 +17398,19 @@
         [
           1797817916777,
           27430
+        ],
+        [
+          1797910939571,
+          27430
         ]
       ],
       "available": true,
       "recent_sales": [
+        {
+          "date": "2026-12-20",
+          "price": 202.01,
+          "title": "One Piece Card Game OP07 500 Years in the Future Booster Box English SEALED[eBay"
+        },
         {
           "date": "2026-12-19",
           "price": 255.0,
@@ -17397,11 +17430,6 @@
           "date": "2026-12-11",
           "price": 213.03,
           "title": "One Piece Card Game OP07 500 Years in the Future Booster Box English SEALED NM[e"
-        },
-        {
-          "date": "2026-12-06",
-          "price": 266.0,
-          "title": "One Piece Card Game 500 Years in the Future OP-07 Booster Box - English Sealed[e"
         }
       ],
       "ebay_query": "One Piece 500 Years in the Future Booster Box english sealed",
@@ -20012,34 +20040,38 @@
         [
           1797817916777,
           21497
+        ],
+        [
+          1797910939571,
+          21497
         ]
       ],
       "available": true,
       "recent_sales": [
+        {
+          "date": "2026-12-21",
+          "price": 214.95,
+          "title": "Two Legends - Booster Box Unopened English[TCGPlayer]"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 182.5,
+          "title": "One Piece Two Legends Booster Box English OP-08 Factory Sealed Case Fresh[eBay]"
+        },
         {
           "date": "2026-12-20",
           "price": 211.35,
           "title": "2024 ONE PIECE OP-08 TWO LEGENDS SEALED BOOSTER BOX[eBay]"
         },
         {
+          "date": "2026-12-19",
+          "price": 214.95,
+          "title": "Two Legends - Booster Box Unopened English[TCGPlayer]"
+        },
+        {
           "date": "2026-12-18",
           "price": 185.5,
           "title": "Bandai Namco One Piece Card Game Two Legends Booster Box English OP-08 Sealed[eB"
-        },
-        {
-          "date": "2026-12-16",
-          "price": 214.98,
-          "title": "Two Legends - Booster Box Unopened English[TCGPlayer]"
-        },
-        {
-          "date": "2026-12-12",
-          "price": 214.97,
-          "title": "Two Legends - Booster Box Unopened English[TCGPlayer]"
-        },
-        {
-          "date": "2026-12-11",
-          "price": 214.98,
-          "title": "Two Legends - Booster Box Unopened English[TCGPlayer]"
         }
       ],
       "ebay_query": "One Piece Two Legends Booster Box english sealed",
@@ -22638,6 +22670,10 @@
         [
           1797817916777,
           46921
+        ],
+        [
+          1797910939571,
+          46921
         ]
       ],
       "available": true,
@@ -22658,13 +22694,13 @@
           "title": "One Piece OP-09 Emperors in the New World Booster Box English | FACTORY SEALED[e"
         },
         {
-          "date": "2026-12-17",
-          "price": 475.0,
-          "title": "ONE PIECE TCG EMPERORS IN THE NEW WORLD FACTORY SEALED ENGLISH BOOSTER BOX OP-09"
+          "date": "2026-12-18",
+          "price": 552.99,
+          "title": "Emperors in the New World - Booster Box Unopened English[TCGPlayer]"
         },
         {
-          "date": "2026-12-15",
-          "price": 558.0,
+          "date": "2026-12-17",
+          "price": 553.0,
           "title": "Emperors in the New World - Booster Box Unopened English[TCGPlayer]"
         }
       ],
@@ -25260,6 +25296,10 @@
         ],
         [
           1797817916777,
+          23497
+        ],
+        [
+          1797910939571,
           23497
         ]
       ],
@@ -27872,6 +27912,10 @@
         [
           1797817916777,
           47571
+        ],
+        [
+          1797910939571,
+          47571
         ]
       ],
       "available": true,
@@ -30475,6 +30519,10 @@
         [
           1797817916777,
           25498
+        ],
+        [
+          1797910939571,
+          18373
         ]
       ],
       "available": true,
@@ -33061,10 +33109,24 @@
         [
           1797817916777,
           38253
+        ],
+        [
+          1797910939571,
+          38253
         ]
       ],
       "available": true,
       "recent_sales": [
+        {
+          "date": "2026-12-21",
+          "price": 399.0,
+          "title": "One Piece CCG Carrying On His Will OP-13 Booster Box English *New/Sealed*[eBay]"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 373.35,
+          "title": "One Piece TCG OP13 Carrying on His Will Booster Box ENG - OP-13 Sealed[eBay]"
+        },
         {
           "date": "2026-12-21",
           "price": 355.0,
@@ -33078,16 +33140,6 @@
         {
           "date": "2026-12-20",
           "price": 353.41,
-          "title": "2025 ONE PIECE OP-13 CARRYING ON HIS WILL SEALED BOOSTER BOX[eBay]"
-        },
-        {
-          "date": "2026-12-20",
-          "price": 353.41,
-          "title": "2025 ONE PIECE OP-13 CARRYING ON HIS WILL SEALED BOOSTER BOX[eBay]"
-        },
-        {
-          "date": "2026-12-20",
-          "price": 360.34,
           "title": "2025 ONE PIECE OP-13 CARRYING ON HIS WILL SEALED BOOSTER BOX[eBay]"
         }
       ],
@@ -35644,6 +35696,10 @@
         [
           1797817916777,
           21572
+        ],
+        [
+          1797910939571,
+          20063
         ]
       ],
       "available": true,
@@ -38101,6 +38157,10 @@
         [
           1797817916777,
           21066
+        ],
+        [
+          1797910939571,
+          21066
         ]
       ],
       "available": true,
@@ -38108,29 +38168,29 @@
       "box_img": "https://storage.googleapis.com/images.pricecharting.com/36jshkfqgug4rzyg/240.jpg",
       "recent_sales": [
         {
+          "date": "2026-12-21",
+          "price": 187.5,
+          "title": "One Piece OP15 English Booster Box Sealed From Case Unmapped #8[eBay]"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 200.5,
+          "title": "One Piece OP15 English Booster Box Sealed From Case Unmapped #7[eBay]"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 207.5,
+          "title": "One Piece OP15 English Booster Box Sealed From Case Unmapped #6[eBay]"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 195.5,
+          "title": "One Piece OP15 English Booster Box Sealed From Case Unmapped #5[eBay]"
+        },
+        {
           "date": "2026-12-20",
           "price": 241.07,
           "title": "Adventure on Kami's Island Booster Box Unopened English[TCGPlayer]"
-        },
-        {
-          "date": "2026-12-20",
-          "price": 210.66,
-          "title": "2026 ONE PIECE OP15-EB04 ADVENTURE ON KAMI'S ISLAND SEALED BOOSTER BOX[eBay]"
-        },
-        {
-          "date": "2026-12-20",
-          "price": 210.66,
-          "title": "2026 ONE PIECE OP15-EB04 ADVENTURE ON KAMI'S ISLAND SEALED BOOSTER BOX[eBay]"
-        },
-        {
-          "date": "2026-12-20",
-          "price": 194.72,
-          "title": "2026 ONE PIECE OP15-EB04 ADVENTURE ON KAMI'S ISLAND SEALED BOOSTER BOX[eBay]"
-        },
-        {
-          "date": "2026-12-20",
-          "price": 138.94,
-          "title": "2026 ONE PIECE OP15-EB04 ADVENTURE ON KAMI'S ISLAND SEALED BOOSTER BOX[eBay]"
         }
       ],
       "cards": [
@@ -39469,5 +39529,5 @@
       ]
     }
   },
-  "last_updated": "2026-12-21T01:52:48.337850"
+  "last_updated": "2026-12-22T03:43:06.696868"
 }
