@@ -1333,6 +1333,10 @@
         [
           1797995271709,
           100055
+        ],
+        [
+          1798081269086,
+          100055
         ]
       ],
       "available": true,
@@ -4014,6 +4018,10 @@
         ],
         [
           1797995271709,
+          40997
+        ],
+        [
+          1798081269086,
           40997
         ]
       ],
@@ -6706,6 +6714,10 @@
         [
           1797995271709,
           43045
+        ],
+        [
+          1798081269086,
+          43045
         ]
       ],
       "available": true,
@@ -9397,6 +9409,10 @@
         [
           1797995271709,
           43941
+        ],
+        [
+          1798081269086,
+          43941
         ]
       ],
       "available": true,
@@ -12079,10 +12095,19 @@
         [
           1797995271709,
           82000
+        ],
+        [
+          1798081269086,
+          82000
         ]
       ],
       "available": true,
       "recent_sales": [
+        {
+          "date": "2026-12-23",
+          "price": 736.0,
+          "title": "ONE PIECE TCG AWAKENING OF THE NEW ERA FACTORY SEALED BOOSTER BOX OP05[eBay]"
+        },
         {
           "date": "2026-12-21",
           "price": 830.0,
@@ -12102,11 +12127,6 @@
           "date": "2026-12-18",
           "price": 375.96,
           "title": "ONE PIECE CARD GAME OP05 AWAKENING OF THE NEW ERA OP5 ENG NEW SEALED BOOSTER BOX"
-        },
-        {
-          "date": "2026-12-18",
-          "price": 899.0,
-          "title": "Awakening of the New Era - Booster Box Unopened English[TCGPlayer]"
         }
       ],
       "ebay_query": "One Piece Awakening New Era Booster Box english sealed",
@@ -14754,10 +14774,19 @@
         [
           1797995271709,
           23388
+        ],
+        [
+          1798081269086,
+          26930
         ]
       ],
       "available": true,
       "recent_sales": [
+        {
+          "date": "2026-12-23",
+          "price": 275.05,
+          "title": "One Piece TCG OP-06 Wings Of The Captain Booster Box English - SEALED[eBay]"
+        },
         {
           "date": "2026-12-21",
           "price": 374.95,
@@ -14771,11 +14800,6 @@
         {
           "date": "2026-12-20",
           "price": 239.07,
-          "title": "2023 ONE PIECE OP-06 WINGS OF THE CAPTAIN SEALED BOOSTER BOX[eBay]"
-        },
-        {
-          "date": "2026-12-20",
-          "price": 228.67,
           "title": "2023 ONE PIECE OP-06 WINGS OF THE CAPTAIN SEALED BOOSTER BOX[eBay]"
         },
         {
@@ -17430,6 +17454,10 @@
         [
           1797995271709,
           27430
+        ],
+        [
+          1798081269086,
+          26491
         ]
       ],
       "available": true,
@@ -20076,6 +20104,10 @@
         [
           1797995271709,
           21497
+        ],
+        [
+          1798081269086,
+          21317
         ]
       ],
       "available": true,
@@ -22710,6 +22742,10 @@
         [
           1797995271709,
           46921
+        ],
+        [
+          1798081269086,
+          46921
         ]
       ],
       "available": true,
@@ -25341,6 +25377,10 @@
         [
           1797995271709,
           23497
+        ],
+        [
+          1798081269086,
+          23497
         ]
       ],
       "available": true,
@@ -27960,6 +28000,10 @@
         [
           1797995271709,
           47571
+        ],
+        [
+          1798081269086,
+          47571
         ]
       ],
       "available": true,
@@ -30571,6 +30615,10 @@
         [
           1797995271709,
           18373
+        ],
+        [
+          1798081269086,
+          18373
         ]
       ],
       "available": true,
@@ -33165,34 +33213,38 @@
         [
           1797995271709,
           37946
+        ],
+        [
+          1798081269086,
+          37946
         ]
       ],
       "available": true,
       "recent_sales": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
+          "price": 321.0,
+          "title": "BANDAI ONE PIECE CardGame OP13 BOOSTER BOX Carrying On His Will 24pack ENG+Promo"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 399.99,
+          "title": "Carrying On His Will Booster Box Unopened English[TCGPlayer]"
+        },
+        {
+          "date": "2026-12-23",
           "price": 365.0,
-          "title": "Bandai One Piece OP-13 Carrying On His Will English Booster Box From Fresh Case["
-        },
-        {
-          "date": "2026-12-21",
-          "price": 399.0,
-          "title": "One Piece CCG Carrying On His Will OP-13 Booster Box English *New/Sealed*[eBay]"
-        },
-        {
-          "date": "2026-12-21",
-          "price": 373.35,
-          "title": "One Piece TCG OP13 Carrying on His Will Booster Box ENG - OP-13 Sealed[eBay]"
-        },
-        {
-          "date": "2026-12-21",
-          "price": 355.0,
           "title": "Carrying On His Will One Piece Card Game OP-13 English Booster Box Bandai[eBay]"
         },
         {
-          "date": "2026-12-20",
-          "price": 358.95,
-          "title": "2025 ONE PIECE OP-13 CARRYING ON HIS WILL SEALED BOOSTER BOX[eBay]"
+          "date": "2026-12-22",
+          "price": 389.99,
+          "title": "Carrying On His Will Booster Box Unopened English[TCGPlayer]"
+        },
+        {
+          "date": "2026-12-22",
+          "price": 365.0,
+          "title": "Bandai One Piece OP-13 Carrying On His Will English Booster Box From Fresh Case["
         }
       ],
       "ebay_query": "One Piece Carrying On His Will Booster Box english sealed",
@@ -35756,10 +35808,24 @@
         [
           1797995271709,
           20063
+        ],
+        [
+          1798081269086,
+          20063
         ]
       ],
       "available": true,
       "recent_sales": [
+        {
+          "date": "2026-12-23",
+          "price": 207.5,
+          "title": "ONE PIECE TCG THE AZURE SEA'S SEVEN FACTORY SEALED BOOSTER BOX OP14-EB04[eBay]"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 202.5,
+          "title": "ONE PIECE TCG THE AZURE SEA'S SEVEN FACTORY SEALED BOOSTER BOX OP14-EB04[eBay]"
+        },
         {
           "date": "2026-12-20",
           "price": 202.5,
@@ -35774,16 +35840,6 @@
           "date": "2026-12-20",
           "price": 192.5,
           "title": "THE AZURE SEA'S SEVEN ONE PIECE OP 14-EB04 BOOSTER BOX[eBay]"
-        },
-        {
-          "date": "2026-12-20",
-          "price": 185.0,
-          "title": "One Piece OP-14 OP14-EB04 The Azure Sea's Seven Booster Box English New Sealed[e"
-        },
-        {
-          "date": "2026-12-20",
-          "price": 176.7,
-          "title": "2026 ONE PIECE OP14-EB04 THE AZURE SEAS SEVEN SEALED BOOSTER BOX[eBay]"
         }
       ],
       "ebay_query": "One Piece Azure Sea Seven OP-14 Booster Box english sealed",
@@ -38221,6 +38277,10 @@
         [
           1797995271709,
           21066
+        ],
+        [
+          1798081269086,
+          20175
         ]
       ],
       "available": true,
@@ -39589,5 +39649,5 @@
       ]
     }
   },
-  "last_updated": "2026-12-23T03:08:37.163117"
+  "last_updated": "2026-12-24T03:01:53.887556"
 }
